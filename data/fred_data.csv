@@ -3111,6 +3111,7 @@ Date,SeriesID,SeriesName,Value
 2026-11-16,DGS10,10-Year Treasury Yield,5.12
 2026-11-17,DGS10,10-Year Treasury Yield,5.1
 2026-11-18,DGS10,10-Year Treasury Yield,5.07
+2026-11-19,DGS10,10-Year Treasury Yield,5.04
 2015-01-02,DGS2,2-Year Treasury Yield,0.66
 2015-01-05,DGS2,2-Year Treasury Yield,0.68
 2015-01-06,DGS2,2-Year Treasury Yield,0.65
@@ -6082,6 +6083,7 @@ Date,SeriesID,SeriesName,Value
 2026-11-16,DGS2,2-Year Treasury Yield,4.83
 2026-11-17,DGS2,2-Year Treasury Yield,4.8
 2026-11-18,DGS2,2-Year Treasury Yield,4.8
+2026-11-19,DGS2,2-Year Treasury Yield,4.76
 2015-01-01,FEDFUNDS,Federal Funds Rate,0.11
 2015-02-01,FEDFUNDS,Federal Funds Rate,0.11
 2015-03-01,FEDFUNDS,Federal Funds Rate,0.11
