@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-06T19:00:37.483715+00:00",
-  "updated_at_new_york": "2026-12-06T14:00:37.483715-05:00",
-  "market_rows": 17997,
-  "fred_rows": 8600,
+  "updated_at_utc": "2026-12-08T00:16:24.783028+00:00",
+  "updated_at_new_york": "2026-12-07T19:16:24.783028-05:00",
+  "market_rows": 18003,
+  "fred_rows": 8603,
   "status": "success"
 }
