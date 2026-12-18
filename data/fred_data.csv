@@ -3130,6 +3130,7 @@ Date,SeriesID,SeriesName,Value
 2026-12-11,DGS10,10-Year Treasury Yield,4.88
 2026-12-14,DGS10,10-Year Treasury Yield,4.86
 2026-12-15,DGS10,10-Year Treasury Yield,4.84
+2026-12-16,DGS10,10-Year Treasury Yield,4.9
 2015-01-02,DGS2,2-Year Treasury Yield,0.66
 2015-01-05,DGS2,2-Year Treasury Yield,0.68
 2015-01-06,DGS2,2-Year Treasury Yield,0.65
@@ -6119,6 +6120,7 @@ Date,SeriesID,SeriesName,Value
 2026-12-11,DGS2,2-Year Treasury Yield,4.74
 2026-12-14,DGS2,2-Year Treasury Yield,4.72
 2026-12-15,DGS2,2-Year Treasury Yield,4.67
+2026-12-16,DGS2,2-Year Treasury Yield,4.71
 2015-01-01,FEDFUNDS,Federal Funds Rate,0.11
 2015-02-01,FEDFUNDS,Federal Funds Rate,0.11
 2015-03-01,FEDFUNDS,Federal Funds Rate,0.11
@@ -8483,6 +8485,7 @@ Date,SeriesID,SeriesName,Value
 2026-12-14,SOFR,Secured Overnight Financing Rate,4.14
 2026-12-15,SOFR,Secured Overnight Financing Rate,4.2
 2026-12-16,SOFR,Secured Overnight Financing Rate,4.18
+2026-12-17,SOFR,Secured Overnight Financing Rate,4.17
 2015-01-01,UNRATE,Unemployment Rate,5.7
 2015-02-01,UNRATE,Unemployment Rate,5.5
 2015-03-01,UNRATE,Unemployment Rate,5.4
